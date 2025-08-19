@@ -1,0 +1,10 @@
+numero1 = 5
+numero2 = 3 
+suma = numero 1 + numero 2 
+resta = numero 1 - numero 2
+multiplicacion = numero 1 * numero 2
+division = numero 1 / numero 2
+print(suma) 
+print(resta) 
+print(multiplicacion) 
+print(division) 
